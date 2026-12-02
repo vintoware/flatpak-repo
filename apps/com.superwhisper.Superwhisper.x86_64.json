@@ -2,8 +2,8 @@
   "id": "com.superwhisper.Superwhisper",
   "arch": "x86_64",
   "branch": "stable",
-  "version": "1.4.0-4",
-  "bundle_url": "https://github.com/vintoware/superwhisper-flatpak/releases/download/v1.4.0-4/com.superwhisper.Superwhisper.x86_64.flatpak",
-  "bundle_sha256": "d46751dd53e9b651dcc8f6e53903825a63f506887449da1956fb84c8fbc7ded6",
-  "source": "https://github.com/vintoware/superwhisper-flatpak/releases/tag/v1.4.0-4"
+  "version": "1.4.1-4",
+  "bundle_url": "https://github.com/vintoware/superwhisper-flatpak/releases/download/v1.4.1-4/com.superwhisper.Superwhisper.x86_64.flatpak",
+  "bundle_sha256": "010aa62aa362c85f2bbc7ca1dfe6f9c9e391c12094eac397e62584adc87013c6",
+  "source": "https://github.com/vintoware/superwhisper-flatpak/releases/tag/v1.4.1-4"
 }
